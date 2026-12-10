@@ -69,4 +69,4 @@ namespace MiPrimeraAplicacion
             lblRespuesta.Text = "Respuesta: " + Math.Round(resultado, 2).ToString();
         }
     }
-}
+},

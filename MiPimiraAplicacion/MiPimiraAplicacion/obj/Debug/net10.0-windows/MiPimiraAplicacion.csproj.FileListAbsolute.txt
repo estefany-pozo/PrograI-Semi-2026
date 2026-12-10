@@ -1,0 +1,7 @@
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPrimeraAplicacion.Form1.resources
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.csproj.GenerateResource.cache
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.AssemblyInfoInputs.cache
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.AssemblyInfo.cs
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.csproj.CoreCompileInputs.cache
+C:\Users\fany5\source\repos\PrograI-Semi-2026\MiPimiraAplicacion\MiPimiraAplicacion\obj\Debug\net10.0-windows\MiPimiraAplicacion.sourcelink.json

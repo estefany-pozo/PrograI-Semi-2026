@@ -27,37 +27,37 @@ namespace MiPrimeraAplicacion
             num2 = Double.Parse(txtNum2.Text);
             resultado = 0;
 
-            if (rdbSuma.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Suma")
             {
                 resultado = num1 + num2;
             }
 
-            if (rdbResta.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Resta")
             {
                 resultado = num1 - num2;
             }
 
-            if (rdbMultiplicacion.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Multiplicacion")
             {
                 resultado = num1 * num2;
             }
 
-            if (rdbDivision.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Division")
             {
                 resultado = num1 / num2;
             }
 
-            if (rdbExponente.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Exponente")
             {
                 resultado = Math.Pow(num1, num2);
             }
 
-            if (rdbRaiz.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Raiz")
             {
                 resultado = Math.Pow(num1, 1 / num2);
             }
 
-            if (rdbFactorial.Checked)
+            if (cmbOperacion.SelectedItem.ToString() == "Factorial")
             {
                 resultado = 1;
                 for (int i = 1; i <= num1; i++)

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiPimiraAplicacion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74db94dc69a7fc9b695207a20aa386a88e530d2c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fad0d22b89fe2839bb6b94e10d62bd24f2a0cbbc")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiPimiraAplicacion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiPimiraAplicacion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
